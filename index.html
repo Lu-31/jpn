@@ -33,7 +33,17 @@ h1{font-size:30px;line-height:1.25;letter-spacing:.02em;color:#eee;margin:9px 0 
 .small{font-size:13px;color:#999}
 .place-link{color:var(--link)}
 .photo{margin:15px 0 20px}
-.photo img{display:block;width:100%;max-height:430px;object-fit:cover;border-radius:8px;background:#252525;border:1px solid #333}
+.photo img{
+    display:block;
+    width:75%;
+    max-height:320px;
+    height:auto;
+    object-fit:contain;
+    margin:0 auto;
+    border-radius:8px;
+    background:#252525;
+    border:1px solid #333;
+}
 .photo figcaption{font-size:11px;color:#777;margin-top:6px}
 .photo img:not([src]),.photo img[src=""]{display:none}
 .note{color:#999;font-size:13px}
