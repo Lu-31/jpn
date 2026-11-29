@@ -1,0 +1,324 @@
+{
+  "trip": {
+    "title": "JAPAN // FIELD NOTES",
+    "subtitle": "OSAKA · KYOTO · TOKYO",
+    "year": "2026",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-15",
+    "tagline": "Eight days. Three cities. One unforgettable journey.",
+    "currency": "JPY"
+  },
+  "flights": [
+    {
+      "date": "12.08",
+      "route": "上海浦东 PVG T2 → 关西 KIX T2",
+      "depart": "08:05",
+      "arrive": "11:20",
+      "note": "抵达后乘机场巴士及铁路前往天满桥站。请以实际车票和当日交通信息为准。"
+    },
+    {
+      "date": "12.11",
+      "route": "关西 KIX T2 → 成田 NRT T1",
+      "depart": "15:00",
+      "arrive": "16:25",
+      "note": "抵达东京后前往 Villa Fontaine Tokyo Hatchobori。"
+    },
+    {
+      "date": "12.15",
+      "route": "成田 NRT T3 → 上海浦东 PVG T2",
+      "depart": "19:40",
+      "arrive": "22:35",
+      "note": "建议提前确认航站楼、值机柜台及机场交通。"
+    }
+  ],
+  "hotels": [
+    {
+      "city": "OSAKA",
+      "name": "Hotel Keihan Tenmabashi Ekimae",
+      "address": "2-13 Tenmabashikyomachi, Chuo-ku, Osaka, Japan",
+      "note": "你提供的原始地址写成了东京地址；这里暂按酒店名称对应的大阪地址录入，请对照订单确认。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Hotel+Keihan+Tenmabashi+Ekimae"
+    },
+    {
+      "city": "TOKYO",
+      "name": "Villa Fontaine Tokyo Hatchobori",
+      "address": "3-3-3 Nihonbashi Kayabacho, Chuo-ku, Tokyo, Japan",
+      "note": "按你提供的地址录入；请以酒店订单上的正式地址为准。",
+      "map": "https://www.google.com/maps/search/?api=1&query=Villa+Fontaine+Tokyo+Hatchobori"
+    }
+  ],
+  "days": [
+    {
+      "date": "12.08",
+      "weekday": "TUE",
+      "city": "OSAKA",
+      "title": "抵达关西 · 入住天满桥",
+      "summary": "从上海飞抵关西机场，前往大阪酒店，安顿后自由活动。",
+      "hero": "assets/images/osaka/day-1208.jpg",
+      "items": [
+        {
+          "time": "08:05",
+          "title": "上海浦东国际机场 T2 起飞",
+          "detail": "航班：PVG T2 → KIX T2",
+          "type": "flight"
+        },
+        {
+          "time": "11:20",
+          "title": "抵达关西国际机场 T2",
+          "detail": "入境、取行李，确认机场巴士乘车点。",
+          "type": "transport"
+        },
+        {
+          "time": "抵达后",
+          "title": "前往天满桥站",
+          "detail": "按你的计划：机场巴士 → 阪神本线 → 谷町线。出发前请再核对实际换乘路线。",
+          "type": "transport"
+        },
+        {
+          "time": "入住",
+          "title": "Hotel Keihan Tenmabashi Ekimae",
+          "detail": "大阪天满桥站附近酒店。",
+          "type": "hotel"
+        }
+      ],
+      "places": [
+        {
+          "name": "关西国际机场 T2",
+          "address": "Kansai International Airport Terminal 2, Osaka, Japan"
+        },
+        {
+          "name": "Hotel Keihan Tenmabashi Ekimae",
+          "address": "2-13 Tenmabashikyomachi, Chuo-ku, Osaka, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.09",
+      "weekday": "WED",
+      "city": "KYOTO",
+      "title": "任天堂博物馆",
+      "summary": "前往京都宇治，参观任天堂博物馆。",
+      "hero": "assets/images/kyoto/day-1209.jpg",
+      "items": [
+        {
+          "time": "上午",
+          "title": "前往宇治小仓",
+          "detail": "从大阪出发前往任天堂博物馆，预留交通及入场缓冲时间。",
+          "type": "transport"
+        },
+        {
+          "time": "待确认",
+          "title": "任天堂博物馆",
+          "detail": "〒611-0042 京都府宇治市小倉町神楽田56番地。请确认预约时段及入场凭证。",
+          "type": "spot"
+        }
+      ],
+      "places": [
+        {
+          "name": "任天堂博物馆",
+          "address": "Nintendo Museum, 56 Kagur田, Ogura-cho, Uji, Kyoto, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.10",
+      "weekday": "THU",
+      "city": "OSAKA",
+      "title": "日本环球影城",
+      "summary": "全天游玩 Universal Studios Japan。",
+      "hero": "assets/images/osaka/day-1210.jpg",
+      "items": [
+        {
+          "time": "全天",
+          "title": "日本环球影城 USJ",
+          "detail": "日本〒554-0031 Osaka, Konohana Ward, Sakurajima, 2 Chome−1−33。建议提前确认开园时间、快速通行券及入园规则。",
+          "type": "spot"
+        }
+      ],
+      "places": [
+        {
+          "name": "日本环球影城 USJ",
+          "address": "Universal Studios Japan, 2 Chome-1-33 Sakurajima, Konohana Ward, Osaka, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.11",
+      "weekday": "FRI",
+      "city": "TOKYO",
+      "title": "飞往东京 · 六本木灯饰 · 东京塔",
+      "summary": "下午从关西飞往成田，晚上游览六本木及东京塔圣诞集市。",
+      "hero": "assets/images/tokyo/day-1211.jpg",
+      "items": [
+        {
+          "time": "15:00",
+          "title": "关西机场 T2 起飞",
+          "detail": "KIX T2 → NRT T1",
+          "type": "flight"
+        },
+        {
+          "time": "16:25",
+          "title": "抵达成田机场 T1",
+          "detail": "取行李后前往东京市区。",
+          "type": "transport"
+        },
+        {
+          "time": "晚上",
+          "title": "六本木灯饰",
+          "detail": "六本木站前，Minato City, Tokyo。",
+          "type": "spot"
+        },
+        {
+          "time": "晚上",
+          "title": "东京塔圣诞集市",
+          "detail": "〒105-0011 Tokyo, Minato City, Shibakoen, 4 Chome−2−8。",
+          "type": "spot"
+        },
+        {
+          "time": "入住",
+          "title": "Villa Fontaine Tokyo Hatchobori",
+          "detail": "东京八丁堀酒店。",
+          "type": "hotel"
+        }
+      ],
+      "places": [
+        {
+          "name": "六本木灯饰",
+          "address": "Roppongi Station, 7 Chome-15 Roppongi, Minato City, Tokyo, Japan"
+        },
+        {
+          "name": "东京塔圣诞集市",
+          "address": "4 Chome-2-8 Shibakoen, Minato City, Tokyo, Japan"
+        },
+        {
+          "name": "Villa Fontaine Tokyo Hatchobori",
+          "address": "3-3-3 Nihonbashi Kayabacho, Chuo-ku, Tokyo, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.12",
+      "weekday": "SAT",
+      "city": "TOKYO",
+      "title": "浅草 · 涩谷 SKY · 台场花火",
+      "summary": "东京经典景点与夜间台场活动。",
+      "hero": "assets/images/tokyo/day-1212.jpg",
+      "items": [
+        {
+          "time": "上午",
+          "title": "浅草寺",
+          "detail": "〒111-0032 Tokyo, Taito City, Asakusa, 2 Chome−3−1。",
+          "type": "spot"
+        },
+        {
+          "time": "下午",
+          "title": "涩谷 SKY",
+          "detail": "〒150-6145 Tokyo, Shibuya, 2 Chome−24−12 Shibuya Scramble Square。请确认预约入场时间。",
+          "type": "spot"
+        },
+        {
+          "time": "晚上",
+          "title": "台场 / 台场海滨公园",
+          "detail": "你计划在台场观看花火大会；请核实活动日期、举办地点、交通管制及返程末班车。",
+          "type": "spot"
+        }
+      ],
+      "places": [
+        {
+          "name": "浅草寺",
+          "address": "2 Chome-3-1 Asakusa, Taito City, Tokyo, Japan"
+        },
+        {
+          "name": "涩谷 SKY",
+          "address": "Shibuya Scramble Square, 2 Chome-24-12 Shibuya, Tokyo, Japan"
+        },
+        {
+          "name": "台场海滨公园",
+          "address": "Odaiba Marine Park, Minato City, Tokyo, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.13",
+      "weekday": "SUN",
+      "city": "TOKYO",
+      "title": "Tokyo Disneyland",
+      "summary": "东京迪士尼乐园一日游。",
+      "hero": "assets/images/tokyo/day-1213.jpg",
+      "items": [
+        {
+          "time": "全天",
+          "title": "Tokyo Disneyland",
+          "detail": "建议提前购买门票，并在出发前查看官方开放时间及园区公告。",
+          "type": "spot"
+        }
+      ],
+      "places": [
+        {
+          "name": "Tokyo Disneyland",
+          "address": "1-1 Maihama, Urayasu, Chiba, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.14",
+      "weekday": "MON",
+      "city": "TOKYO",
+      "title": "Tokyo DisneySea",
+      "summary": "东京迪士尼海洋一日游。",
+      "hero": "assets/images/tokyo/day-1214.jpg",
+      "items": [
+        {
+          "time": "全天",
+          "title": "Tokyo DisneySea",
+          "detail": "建议提前购买门票，并提前规划热门项目及入园安排。",
+          "type": "spot"
+        }
+      ],
+      "places": [
+        {
+          "name": "Tokyo DisneySea",
+          "address": "1-13 Maihama, Urayasu, Chiba, Japan"
+        }
+      ]
+    },
+    {
+      "date": "12.15",
+      "weekday": "TUE",
+      "city": "TOKYO",
+      "title": "秋叶原 · 返程上海",
+      "summary": "最后在秋叶原活动，之后前往成田机场 T3。",
+      "hero": "assets/images/tokyo/day-1215.jpg",
+      "items": [
+        {
+          "time": "上午",
+          "title": "秋叶原",
+          "detail": "最后购物及自由活动。建议预留前往成田机场的充足时间。",
+          "type": "spot"
+        },
+        {
+          "time": "出发前",
+          "title": "前往成田机场 T3",
+          "detail": "再次确认机场交通、航站楼及值机截止时间。",
+          "type": "transport"
+        },
+        {
+          "time": "19:40",
+          "title": "成田机场 T3 起飞",
+          "detail": "NRT T3 → PVG T2，预计 22:35 抵达。",
+          "type": "flight"
+        }
+      ],
+      "places": [
+        {
+          "name": "秋叶原",
+          "address": "Akihabara, Chiyoda City, Tokyo, Japan"
+        },
+        {
+          "name": "成田国际机场 T3",
+          "address": "Narita International Airport Terminal 3, Narita, Chiba, Japan"
+        }
+      ]
+    }
+  ]
+}

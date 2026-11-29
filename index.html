@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Japan 2026 personal travel planner — Osaka, Kyoto and Tokyo.">
+  <title>JAPAN // FIELD NOTES — 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">J/26</span><span>FIELD NOTES <small>PERSONAL TRAVEL SYSTEM</small></span></a>
+    <div class="top-meta"><span class="live-dot"></span><span>TRIP STATUS: PLANNING</span><span class="top-divider"></span><span>08—15 DEC 2026</span></div>
+    <button class="icon-button" id="themeButton" title="切换强调色" aria-label="切换强调色">◐</button>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> TRAVEL ARCHIVE / 001</div>
+        <h1>JAPAN<span class="title-slash"> //</span><br><em>FIELD NOTES</em></h1>
+        <p class="hero-sub">八日 · 三城 · 一场冬日旅行。<br><span>OSAKA — KYOTO — TOKYO</span></p>
+        <div class="hero-stats">
+          <div><strong>08</strong><span>DAYS</span></div><div><strong>03</strong><span>CITIES</span></div><div><strong>12.08</strong><span>DEPARTURE</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="sun-disc"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="hero-coordinates">35° 40' N<br>139° 42' E</div>
+        <div class="hero-visual-label"><span>WINTER ROUTE</span><b>JP / 2026</b></div>
+      </div>
+    </section>
+
+    <section class="overview-grid">
+      <article class="panel route-panel">
+        <div class="panel-head"><div><span class="section-index">01 / ROUTE</span><h2>旅程概览 <small>THE ROUTE</small></h2></div><span class="panel-code">JP-1208</span></div>
+        <div class="route-track">
+          <div class="route-stop"><span class="route-node active"></span><div><b>OSAKA</b><small>12.08 — 12.10</small></div></div>
+          <div class="route-connector"></div>
+          <div class="route-stop"><span class="route-node"></span><div><b>KYOTO</b><small>12.09 / DAY TRIP</small></div></div>
+          <div class="route-connector"></div>
+          <div class="route-stop"><span class="route-node"></span><div><b>TOKYO</b><small>12.11 — 12.15</small></div></div>
+        </div>
+        <p class="muted route-note">从关西出发，穿过古都，最后抵达东京。</p>
+      </article>
+      <article class="panel flight-panel">
+        <div class="panel-head"><div><span class="section-index">02 / FLIGHTS</span><h2>航班信息 <small>FLIGHT LOG</small></h2></div><span class="panel-code">3 FLIGHTS</span></div>
+        <div id="flightList" class="flight-list"></div>
+      </article>
+    </section>
+
+    <section class="section-block" id="itinerary">
+      <div class="section-heading"><div><span class="section-index">03 / DAILY LOG</span><h2>每日行程 <small>ITINERARY</small></h2></div><div class="progress-wrap"><div class="progress-label"><span>TRIP CHECKLIST</span><b id="progressText">0 / 8 DAYS</b></div><div class="progress-bar"><i id="progressBar"></i></div></div></div>
+      <div class="day-tabs" id="dayTabs" role="tablist" aria-label="选择旅行日期"></div>
+      <div class="day-layout">
+        <article class="panel day-main" id="dayPanel"></article>
+        <aside class="side-stack">
+          <article class="panel hotel-panel"><div class="panel-head"><div><span class="section-index">04 / STAY</span><h2>住宿信息 <small>HOTELS</small></h2></div></div><div id="hotelList"></div></article>
+          <article class="panel quick-panel"><div class="panel-head"><div><span class="section-index">05 / QUICK TOOLS</span><h2>快捷入口 <small>LINKS</small></h2></div></div>
+            <a href="https://www.google.com/maps" target="_blank" rel="noreferrer" class="quick-link"><span>⌖</span><div><b>Google Maps</b><small>地图与导航</small></div><i>↗</i></a>
+            <a href="https://www.japan.travel/en/" target="_blank" rel="noreferrer" class="quick-link"><span>↗</span><div><b>Japan Travel</b><small>日本旅行官方信息</small></div><i>↗</i></a>
+            <button class="quick-link export-button" id="exportButton"><span>↓</span><div><b>导出打卡记录</b><small>下载当前设备的进度</small></div><i>↓</i></button>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-block gallery-section">
+      <div class="section-heading"><div><span class="section-index">06 / VISUAL MEMORY</span><h2>旅途图鉴 <small>PHOTO WALL</small></h2></div><span class="muted small-note">替换 assets/images 中的图片即可展示你的原图</span></div>
+      <div class="gallery-grid">
+        <div class="gallery-tile tile-large"><img src="assets/images/osaka/day-1210.jpg" alt="大阪环球影城" onerror="this.parentElement.classList.add('image-placeholder')"><span>OSAKA / 01</span><b>大阪 · 霓虹与冒险</b></div>
+        <div class="gallery-tile"><img src="assets/images/kyoto/day-1209.jpg" alt="京都任天堂博物馆" onerror="this.parentElement.classList.add('image-placeholder')"><span>KYOTO / 02</span><b>京都 · 游戏记忆</b></div>
+        <div class="gallery-tile"><img src="assets/images/tokyo/day-1212.jpg" alt="东京城市夜景" onerror="this.parentElement.classList.add('image-placeholder')"><span>TOKYO / 03</span><b>东京 · 城市脉冲</b></div>
+      </div>
+    </section>
+
+    <footer><div class="footer-brand">J/26 <span>FIELD NOTES</span></div><p>MADE FOR THE JOURNEY · 2026</p><p class="footer-tip">提示：打卡进度保存在当前浏览器。公开部署时，请勿上传订单号、证件号等私人信息。</p></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
