@@ -1,88 +1,160 @@
-<!doctype html>
+<!DOCTYPE html> //a
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d18">
-  <meta name="description" content="Japan 2026 personal travel planner — Osaka, Kyoto and Tokyo.">
-  <title>JAPAN // FIELD NOTES — 2026</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171717">
+<title>日本旅行 · 2026.12.08—12.15</title>
+<style>
+:root{--bg:#171717;--panel:#1d1d1d;--text:#c9c9c9;--muted:#929292;--line:#3a3a3a;--link:#168be8;--white:#eeeeee}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",Arial,sans-serif;font-size:16px;line-height:1.75}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+.sidebar{position:fixed;inset:0 auto 0 0;width:238px;padding:30px 18px;background:#111;border-right:1px solid #303030;overflow-y:auto}
+.sidebar-title{font-size:15px;font-weight:650;color:#eee;margin:0 0 7px}
+.sidebar-sub{font-size:10px;letter-spacing:.13em;color:#777;margin:0 0 25px}
+.nav-label{font-size:10px;letter-spacing:.12em;color:#777;margin:22px 9px 7px}
+.sidebar a{display:block;padding:7px 10px;border-radius:6px;color:#b8b8b8;font-size:13px;line-height:1.45;margin:2px 0}
+.sidebar a:hover{background:#242424;color:#fff;text-decoration:none}
+main{margin-left:238px;padding:44px 5vw 80px;max-width:1180px}
+.intro{padding:0 0 30px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.kicker{font-size:10px;letter-spacing:.16em;color:#777}
+h1{font-size:30px;line-height:1.25;letter-spacing:.02em;color:#eee;margin:9px 0 8px;font-weight:650}
+.intro p{margin:0;color:#999;font-size:13px}
+.day{padding:25px 27px 30px;margin:0 0 20px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.012);scroll-margin-top:22px}
+.day h2{font-size:21px;line-height:1.45;font-weight:650;color:#e5e5e5;margin:0 0 16px}
+.day h3{font-size:16px;font-weight:600;color:#ddd;margin:22px 0 7px}
+.day p{margin:8px 0}
+.flight{padding:10px 13px;background:#242424;border-radius:7px;margin:10px 0 15px;color:#ddd}
+.hotel{padding:10px 13px;background:#242424;border-radius:7px;margin:12px 0}
+.hotel strong{color:#eee}
+.small{font-size:13px;color:#999}
+.place-link{color:var(--link)}
+.photo{margin:15px 0 20px}
+.photo img{display:block;width:100%;max-height:430px;object-fit:cover;border-radius:8px;background:#252525;border:1px solid #333}
+.photo figcaption{font-size:11px;color:#777;margin-top:6px}
+.photo img:not([src]),.photo img[src=""]{display:none}
+.note{color:#999;font-size:13px}
+.map{display:inline-block;margin:4px 0 8px;color:var(--link);font-size:13px}
+hr{border:0;border-top:1px solid #333;margin:22px 0}
+.end{color:#777;font-size:11px;text-align:center;padding:20px 0}
+@media(max-width:760px){
+ .sidebar{position:sticky;top:0;width:100%;height:auto;max-height:none;padding:10px 12px;z-index:5;border-right:0;border-bottom:1px solid #333;display:block;white-space:nowrap;overflow-x:auto;overflow-y:hidden}
+ .sidebar-title{display:inline-block;margin:0 12px 0 2px;font-size:13px}
+ .sidebar-sub,.nav-label{display:none}
+ .sidebar nav{display:inline-flex;gap:3px;vertical-align:middle}
+ .sidebar a{display:inline-block;margin:0;padding:7px 9px;font-size:12px}
+ main{margin:0;padding:24px 15px 55px}
+ h1{font-size:25px}
+ .day{padding:20px 17px 23px;margin-bottom:14px}
+ .day h2{font-size:19px}
+ .photo img{max-height:300px}
+}
+</style>
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">J/26</span><span>FIELD NOTES <small>PERSONAL TRAVEL SYSTEM</small></span></a>
-    <div class="top-meta"><span class="live-dot"></span><span>TRIP STATUS: PLANNING</span><span class="top-divider"></span><span>08—15 DEC 2026</span></div>
-    <button class="icon-button" id="themeButton" title="切换强调色" aria-label="切换强调色">◐</button>
+<aside class="sidebar">
+  <div class="sidebar-title">日本旅行 · 2026</div>
+  <div class="sidebar-sub">OSAKA / KYOTO / TOKYO</div>
+  <nav aria-label="行程目录">
+    <div class="nav-label">行程目录</div>
+    <a href="#d1208">12.8 抵达大阪</a>
+    <a href="#d1209">12.9 任天堂博物馆</a>
+    <a href="#d1210">12.10 环球影城</a>
+    <a href="#d1211">12.11 东京夜游</a>
+    <a href="#d1212">12.12 东京一日游</a>
+    <a href="#d1213">12.13 Disney Land</a>
+    <a href="#d1214">12.14 Disney Sea</a>
+    <a href="#d1215">12.15 秋叶原·返程</a>
+  </nav>
+</aside>
+
+<main>
+  <header class="intro">
+    <div class="kicker">TRAVEL NOTES / DECEMBER 2026</div>
+    <h1>日本旅行记录</h1>
+    <p>2026.12.08 — 2026.12.15　·　大阪 / 京都 / 东京</p>
   </header>
 
-  <main class="shell">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-line"></span> TRAVEL ARCHIVE / 001</div>
-        <h1>JAPAN<span class="title-slash"> //</span><br><em>FIELD NOTES</em></h1>
-        <p class="hero-sub">八日 · 三城 · 一场冬日旅行。<br><span>OSAKA — KYOTO — TOKYO</span></p>
-        <div class="hero-stats">
-          <div><strong>08</strong><span>DAYS</span></div><div><strong>03</strong><span>CITIES</span></div><div><strong>12.08</strong><span>DEPARTURE</span></div>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="sun-disc"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
-        <div class="hero-coordinates">35° 40' N<br>139° 42' E</div>
-        <div class="hero-visual-label"><span>WINTER ROUTE</span><b>JP / 2026</b></div>
-      </div>
-    </section>
+  <section class="day" id="d1208">
+    <h2>12.8 浦东国际机场 T2 — 关西国际机场 T2</h2>
+    <div class="flight">起飞：08:05　落地：11:20</div>
+    <p>抵达关西国际机场 T2 后，乘机场巴士，再换乘阪神本线、谷町线前往天满桥站。具体换乘请以当天交通信息为准。</p>
+    <div class="hotel"><strong>酒店：Hotel Keihan Tenmabashi Ekimae</strong><br><span class="small">大阪 · 天满桥</span></div>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Keihan+Tenmabashi+Ekimae">Google Maps · 酒店位置 ↗</a>
+    <figure class="photo"><img src="assets/images/hotels/osaka-hotel.jpg" alt="大阪酒店照片"><figcaption>Hotel Keihan Tenmabashi Ekimae</figcaption></figure>
+  </section>
 
-    <section class="overview-grid">
-      <article class="panel route-panel">
-        <div class="panel-head"><div><span class="section-index">01 / ROUTE</span><h2>旅程概览 <small>THE ROUTE</small></h2></div><span class="panel-code">JP-1208</span></div>
-        <div class="route-track">
-          <div class="route-stop"><span class="route-node active"></span><div><b>OSAKA</b><small>12.08 — 12.10</small></div></div>
-          <div class="route-connector"></div>
-          <div class="route-stop"><span class="route-node"></span><div><b>KYOTO</b><small>12.09 / DAY TRIP</small></div></div>
-          <div class="route-connector"></div>
-          <div class="route-stop"><span class="route-node"></span><div><b>TOKYO</b><small>12.11 — 12.15</small></div></div>
-        </div>
-        <p class="muted route-note">从关西出发，穿过古都，最后抵达东京。</p>
-      </article>
-      <article class="panel flight-panel">
-        <div class="panel-head"><div><span class="section-index">02 / FLIGHTS</span><h2>航班信息 <small>FLIGHT LOG</small></h2></div><span class="panel-code">3 FLIGHTS</span></div>
-        <div id="flightList" class="flight-list"></div>
-      </article>
-    </section>
+  <section class="day" id="d1209">
+    <h2>12.9 任天堂博物馆</h2>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nintendo+Museum+Uji+Kyoto">任天堂博物馆 ↗</a></p>
+    <p>〒611-0042 京都府宇治市小倉町神楽田56番地</p>
+    <figure class="photo"><img src="assets/images/kyoto/nintendo-museum.jpg" alt="任天堂博物馆"><figcaption>任天堂博物馆</figcaption></figure>
+  </section>
 
-    <section class="section-block" id="itinerary">
-      <div class="section-heading"><div><span class="section-index">03 / DAILY LOG</span><h2>每日行程 <small>ITINERARY</small></h2></div><div class="progress-wrap"><div class="progress-label"><span>TRIP CHECKLIST</span><b id="progressText">0 / 8 DAYS</b></div><div class="progress-bar"><i id="progressBar"></i></div></div></div>
-      <div class="day-tabs" id="dayTabs" role="tablist" aria-label="选择旅行日期"></div>
-      <div class="day-layout">
-        <article class="panel day-main" id="dayPanel"></article>
-        <aside class="side-stack">
-          <article class="panel hotel-panel"><div class="panel-head"><div><span class="section-index">04 / STAY</span><h2>住宿信息 <small>HOTELS</small></h2></div></div><div id="hotelList"></div></article>
-          <article class="panel quick-panel"><div class="panel-head"><div><span class="section-index">05 / QUICK TOOLS</span><h2>快捷入口 <small>LINKS</small></h2></div></div>
-            <a href="https://www.google.com/maps" target="_blank" rel="noreferrer" class="quick-link"><span>⌖</span><div><b>Google Maps</b><small>地图与导航</small></div><i>↗</i></a>
-            <a href="https://www.japan.travel/en/" target="_blank" rel="noreferrer" class="quick-link"><span>↗</span><div><b>Japan Travel</b><small>日本旅行官方信息</small></div><i>↗</i></a>
-            <button class="quick-link export-button" id="exportButton"><span>↓</span><div><b>导出打卡记录</b><small>下载当前设备的进度</small></div><i>↓</i></button>
-          </article>
-        </aside>
-      </div>
-    </section>
+  <section class="day" id="d1210">
+    <h2>12.10 环球影城</h2>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan">日本环球影城 ↗</a></p>
+    <p>日本〒554-0031 Osaka, Konohana Ward, Sakurajima, 2 Chome−1−33</p>
+    <figure class="photo"><img src="assets/images/osaka/usj.jpg" alt="日本环球影城"><figcaption>Universal Studios Japan</figcaption></figure>
+  </section>
 
-    <section class="section-block gallery-section">
-      <div class="section-heading"><div><span class="section-index">06 / VISUAL MEMORY</span><h2>旅途图鉴 <small>PHOTO WALL</small></h2></div><span class="muted small-note">替换 assets/images 中的图片即可展示你的原图</span></div>
-      <div class="gallery-grid">
-        <div class="gallery-tile tile-large"><img src="assets/images/osaka/day-1210.jpg" alt="大阪环球影城" onerror="this.parentElement.classList.add('image-placeholder')"><span>OSAKA / 01</span><b>大阪 · 霓虹与冒险</b></div>
-        <div class="gallery-tile"><img src="assets/images/kyoto/day-1209.jpg" alt="京都任天堂博物馆" onerror="this.parentElement.classList.add('image-placeholder')"><span>KYOTO / 02</span><b>京都 · 游戏记忆</b></div>
-        <div class="gallery-tile"><img src="assets/images/tokyo/day-1212.jpg" alt="东京城市夜景" onerror="this.parentElement.classList.add('image-placeholder')"><span>TOKYO / 03</span><b>东京 · 城市脉冲</b></div>
-      </div>
-    </section>
+  <section class="day" id="d1211">
+    <h2>12.11 关西机场 T2 — 成田机场 T1 — 六本木 — 东京塔</h2>
+    <div class="flight">起飞：15:00　落地：16:25</div>
+    <div class="hotel"><strong>酒店：Villa Fontaine Tokyo Hatchobori</strong><br><span class="small">东京 · 八丁堀</span></div>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Villa+Fontaine+Tokyo+Hatchobori">Google Maps · 酒店位置 ↗</a>
+    <h3>六本木灯饰</h3>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Roppongi+Station+Tokyo">六本木车站前 ↗</a></p>
+    <p>日本〒106-0032 Tokyo, Minato City, Roppongi, 7-chōme−15</p>
+    <figure class="photo"><img src="assets/images/tokyo/roppongi-illumination.jpg" alt="六本木灯饰"><figcaption>六本木灯饰</figcaption></figure>
+    <h3>东京塔圣诞集市</h3>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tokyo+Tower+Christmas+Market">东京塔圣诞集市 ↗</a></p>
+    <p>日本〒105-0011 Tokyo, Minato City, Shibakoen, 4 Chome−2−8</p>
+    <figure class="photo"><img src="assets/images/tokyo/tokyo-tower-market.jpg" alt="东京塔圣诞集市"><figcaption>东京塔圣诞集市</figcaption></figure>
+  </section>
 
-    <footer><div class="footer-brand">J/26 <span>FIELD NOTES</span></div><p>MADE FOR THE JOURNEY · 2026</p><p class="footer-tip">提示：打卡进度保存在当前浏览器。公开部署时，请勿上传订单号、证件号等私人信息。</p></footer>
-  </main>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="script.js"></script>
+  <section class="day" id="d1212">
+    <h2>12.12 浅草寺 — 涩谷 SKY — 台场花火大会</h2>
+    <h3>浅草寺</h3>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sensoji+Temple+Tokyo">浅草寺 ↗</a></p>
+    <p>日本〒111-0032 Tokyo, Taito City, Asakusa, 2 Chome−3−1</p>
+    <figure class="photo"><img src="assets/images/tokyo/sensoji.jpg" alt="浅草寺"><figcaption>浅草寺</figcaption></figure>
+    <h3>涩谷 SKY</h3>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shibuya+Sky">涩谷 SKY ↗</a></p>
+    <p>日本〒150-6145 Tokyo, Shibuya, 2 Chome−24−12 Shibuya Scramble Square</p>
+    <figure class="photo"><img src="assets/images/tokyo/shibuya-sky.jpg" alt="涩谷 SKY"><figcaption>涩谷 SKY</figcaption></figure>
+    <h3>台场花火大会</h3>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Odaiba+Marine+Park">台场海滨公园 ↗</a></p>
+    <figure class="photo"><img src="assets/images/tokyo/odaiba.jpg" alt="台场海滨公园"><figcaption>台场海滨公园</figcaption></figure>
+  </section>
+
+  <section class="day" id="d1213">
+    <h2>12.13 Disney Land</h2>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tokyo+Disneyland">Tokyo Disneyland ↗</a></p>
+    <figure class="photo"><img src="assets/images/tokyo/disneyland.jpg" alt="东京迪士尼乐园"><figcaption>Tokyo Disneyland</figcaption></figure>
+  </section>
+
+  <section class="day" id="d1214">
+    <h2>12.14 Disney Sea</h2>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Tokyo+DisneySea">Tokyo DisneySea ↗</a></p>
+    <figure class="photo"><img src="assets/images/tokyo/disneysea.jpg" alt="东京迪士尼海洋"><figcaption>Tokyo DisneySea</figcaption></figure>
+  </section>
+
+  <section class="day" id="d1215">
+    <h2>12.15 秋叶原 — 成田国际机场 T3 — 浦东国际机场 T2</h2>
+    <h3>秋叶原</h3>
+    <p><a class="place-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Akihabara+Tokyo">秋叶原 ↗</a></p>
+    <figure class="photo"><img src="assets/images/tokyo/akihabara.jpg" alt="秋叶原"><figcaption>秋叶原</figcaption></figure>
+    <hr>
+    <div class="flight">起飞：19:40　落地：22:35</div>
+    <p>成田国际机场 T3 → 上海浦东国际机场 T2</p>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Narita+International+Airport+Terminal+3">成田机场 T3 位置 ↗</a>
+  </section>
+
+  <div class="end">JAPAN TRAVEL NOTES · DECEMBER 2026</div>
+</main>
 </body>
 </html>
