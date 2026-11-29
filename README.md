@@ -1,6 +1,6 @@
 # JAPAN // FIELD NOTES — 2026
 
-一个深色科技风、手机适配的日本旅行行程网站。使用原生 HTML/CSS/JavaScript，无需框架、数据库或构建步骤。
+手机适配的日本旅行行程网站。使用原生 HTML/CSS/JavaScript，无需框架、数据库或构建步骤。
 
 ## 文件结构
 
@@ -8,7 +8,7 @@
 - `style.css`：视觉样式与手机适配
 - `script.js`：日期切换、打卡、进度条、地图链接、导出打卡记录
 - `data/itinerary.json`：全部行程、航班、酒店数据
-- `assets/images/`：放置你自己的图片
+- `assets/images/`：图片
 
 ## 修改行程
 
